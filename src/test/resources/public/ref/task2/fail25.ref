@@ -1,0 +1,10 @@
+Number of Lexical Errors: 0
+
+Number of Syntax Errors: 0
+
+Number of Semantic Errors: 1
+  line 15 - Call to unknown method: 'foo(B, B)'.
+  line 16 - 'C' does not have method 'foo(B, B)'.
+
+Number of Warnings: 0
+

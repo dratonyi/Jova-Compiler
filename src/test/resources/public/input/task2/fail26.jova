@@ -1,0 +1,9 @@
+A {
+  int foo() {
+    int a;
+    a = 1 + 2 + undef_var;
+    a = undef_var1 + undef_var2 + undef_var3;
+    undef_var1 = undef_var2;
+    return 1;
+  }
+}

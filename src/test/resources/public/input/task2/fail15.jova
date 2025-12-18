@@ -1,0 +1,21 @@
+Lord {
+  VidyaGame game;
+}
+
+VidyaGame {
+  int play() { return 1337; }
+  int fun() { return 1; }
+}
+
+ILoveVidya {
+  int wee() {
+    VidyaGame half_life;
+    Lord gaben;
+    bool fun;
+
+    half_life = gaben.game;
+    half_life.play();
+    fun = half_life.!fun;
+    return 0;
+  }
+}

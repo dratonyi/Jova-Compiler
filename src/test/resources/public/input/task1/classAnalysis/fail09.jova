@@ -1,0 +1,13 @@
+TheReal: Krusty {
+  int cookBurger(string name) { return 2; }
+  string withFries(int g) { return "oohh yisss!"; }
+}
+Krusty: Krab {
+  int cookBurger(string name) { return 0; }
+  string withFries(bool rly) { return "no carb pls"; }
+}
+
+Krab {
+  int cookBurger(string bruger_name) { return 1; }
+  string withFries(int g) { return "dunno"; }
+}

@@ -1,0 +1,11 @@
+Number of Lexical Errors: 0
+
+Number of Syntax Errors: 0
+
+Number of Semantic Errors: 0
+
+Number of Warnings: 3
+  2:6 - Method 'cookBurger(string)' overrides method of superclass.
+  3:9 - Method 'withFries(int)' overrides method of superclass.
+  6:6 - Method 'cookBurger(string)' overrides method of superclass.
+

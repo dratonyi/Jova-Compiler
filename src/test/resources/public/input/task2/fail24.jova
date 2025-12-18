@@ -1,0 +1,8 @@
+ChumBucket {
+  int openRestaurant() {
+    ChumBucket cbucket;
+    cbucket = cbucket.this;
+    cbucket = 1.!undef;
+    return 1;
+  }
+}

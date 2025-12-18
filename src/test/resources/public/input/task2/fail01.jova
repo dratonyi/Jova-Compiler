@@ -1,0 +1,8 @@
+Krusty { 
+  int patties;
+  int cookBurger() {
+    int patties;
+    int patties;
+    return 0;
+  }
+}

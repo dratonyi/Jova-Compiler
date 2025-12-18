@@ -1,0 +1,14 @@
+Hello {
+    int a;
+
+    int main() {
+        print("Hello World");
+        int a;
+        return 1;
+    }
+
+    int other() {
+        int a;
+        a = this.a;
+    }
+}

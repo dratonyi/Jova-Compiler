@@ -1,0 +1,20 @@
+A {}
+B: A {}
+C {
+  int foo(A a) { return 0; }
+  int foo(A a, B b) { return 1; }
+  int foo(B b, A a) { return 2; }
+  int bar(A a, B b) { return 3; }
+
+  int foobar() {
+    A a; B b; C c;
+    foo(a);
+    foo(b);
+    foo(a, b);
+    bar(b, b);
+    foo(b, b);
+    c.foo(b, b);
+
+    return 123;
+  }
+}
